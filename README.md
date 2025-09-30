@@ -1,0 +1,1 @@
+This is a game created using html,css and javascrip. In this game we can choose any one among three things i.e., rock,paper or scissors and computer chooses any one among the three and the result is displayed
