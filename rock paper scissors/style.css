@@ -1,0 +1,45 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:cursive;
+}
+
+.gameDiv{
+    width:50vw;
+    height: 45vh;
+    border: 5px solid rgb(0, 0, 0);
+    transform: translate(50%,50%);
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    background-color: rgba(128, 128, 128, 0.411);
+}
+
+#choicebtn{
+    line-height: 40px;
+    width: 120px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: black;
+    color: white;
+}
+
+#choicebtn:active{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+#Playertext{
+    color: blue;
+}
+
+#Computertext{
+    color: rgb(255, 0, 0);
+}
+
+#resulttext{
+    color: rgb(204, 0, 255);
+}
